@@ -37,6 +37,26 @@ I'm an AI engineer with 8+ years of shipping. Most of my code today is written b
   <a href="https://kashanhaider.com/work/autonomous-ai-team/"><img src="assets/built-team.svg" alt="My autonomous AI engineering team" width="49%"></a>
 </p>
 
+<details>
+<summary><b>How my AI team ships code</b> (click to open)</summary>
+<br>
+
+```mermaid
+flowchart LR
+  CTO["CTO agent<br/>plans the work"] --> DEV["Developer agents<br/>write it in worktrees"]
+  DEV --> QA["QA agent<br/>tests it"]
+  DEV --> SEC["Security agent<br/>reviews it"]
+  QA --> PR["Pull request"]
+  SEC --> PR
+  PR --> GATE{"Guarded gateway<br/>checks pass?"}
+  GATE -- yes --> MERGED["Merged"]
+  GATE -- no --> DEV
+```
+
+Claude Code agents I built, on one shared routine. 17,700+ commits in 2026. [How it works →](https://kashanhaider.com/work/autonomous-ai-team/)
+
+</details>
+
 ## Tools I reach for
 
 <p align="center">
