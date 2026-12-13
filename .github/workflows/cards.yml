@@ -1,0 +1,50 @@
+name: Live cards
+
+# Redraws the README's live cards (GitHub stats, latest articles, latest LinkedIn posts) into the
+# `cards` branch, so the default branch never gets a daily commit (fake contribution-graph activity).
+on:
+  schedule:
+    - cron: '30 4 * * *'
+  workflow_dispatch:
+  push:
+    branches: [master]
+    paths: ['scripts/cards/**', '.github/workflows/cards.yml']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: cards
+  cancel-in-progress: false
+
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Check out the cards branch (created on the first run)
+        run: |
+          git fetch origin cards || true
+          if git rev-parse --verify origin/cards >/dev/null 2>&1; then
+            git worktree add cards-out origin/cards
+          else
+            git worktree add --orphan -b cards cards-out
+          fi
+      - run: node scripts/cards/build.mjs --out cards-out
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Publish
+        working-directory: cards-out
+        run: |
+          git config user.name "KASHAN HAIDER"
+          git config user.email "smkh.kashan@gmail.com"
+          git add -A
+          git diff --cached --quiet && { echo "no change"; exit 0; }
+          git commit -q -m "cards: redraw $(date -u +%F)"
+          git push origin HEAD:cards
