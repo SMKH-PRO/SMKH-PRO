@@ -1,4 +1,4 @@
-### Hi, I'm [Kashan Haider][website]: Senior AI Engineer and Team Lead
+### Hi, I'm [Kashan Haider][website]: Senior AI Engineer
 
 [![kashanhaider.com](https://img.shields.io/website?label=kashanhaider.com&style=for-the-badge&url=https%3A%2F%2Fkashanhaider.com)][website]
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-message_me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)][linkedin]
