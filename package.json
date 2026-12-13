@@ -1,0 +1,12 @@
+{
+  "name": "smkh-pro-profile-cards",
+  "private": true,
+  "type": "module",
+  "description": "Draws the profile README's live cards: GitHub stats, latest articles, latest LinkedIn posts.",
+  "scripts": {
+    "cards": "node scripts/cards/build.mjs"
+  },
+  "dependencies": {
+    "sharp": "0.34.5"
+  }
+}
