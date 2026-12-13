@@ -46,7 +46,7 @@ I'm an AI engineer with 8+ years of shipping. Most of my code today is written b
 ## Lately
 
 <p align="center">
-  <img alt="Contribution streak" width="560" src="https://streak-stats.demolab.com/?user=SMKH-PRO&disable_animations=true&hide_border=true&background=0d1d28&ring=ffb547&fire=ffb547&currStreakNum=eaf2f7&sideNums=eaf2f7&currStreakLabel=ffb547&sideLabels=93a8b7&dates=93a8b7&stroke=1f3444">
+  <a href="https://kashanhaider.com/about/"><img alt="My GitHub contributions, private company work included: last year, all time, streaks and the last 52 weeks" src="https://raw.githubusercontent.com/SMKH-PRO/SMKH-PRO/cards/stats.svg" width="100%"></a>
 </p>
 
 <picture>
@@ -54,14 +54,23 @@ I'm an AI engineer with 8+ years of shipping. Most of my code today is written b
   <img alt="A snake eating my contribution graph" src="https://raw.githubusercontent.com/SMKH-PRO/SMKH-PRO/output/snake-light.svg" width="100%">
 </picture>
 
-## Writing
+## Latest on LinkedIn
 
-- [My team of Claude Code agents](https://kashanhaider.com/writing/ai-team-of-claude-code-agents/)
-- [Claude Code in production: rules, hooks and review gates](https://kashanhaider.com/writing/claude-code-in-production/)
-- [What is harness engineering?](https://kashanhaider.com/writing/what-is-harness-engineering/)
-- [Claude subscription vs API cost](https://kashanhaider.com/writing/claude-subscription-vs-api-cost/)
-- [Can you create an MCP server for your website?](https://kashanhaider.com/writing/create-mcp-server-for-your-website/)
-- [How to set ANDROID_HOME on a Mac](https://kashanhaider.com/set-up-android-environment-variables-on-macos/)
+<p align="center">
+  <a href="https://kashanhaider.com/go/?to=linkedin-1"><img src="https://raw.githubusercontent.com/SMKH-PRO/SMKH-PRO/cards/linkedin-1.svg" alt="My newest LinkedIn post" width="49%"></a>
+  <a href="https://kashanhaider.com/go/?to=linkedin-2"><img src="https://raw.githubusercontent.com/SMKH-PRO/SMKH-PRO/cards/linkedin-2.svg" alt="My previous LinkedIn post" width="49%"></a>
+</p>
+
+## Latest writing
+
+<p align="center">
+  <a href="https://kashanhaider.com/go/?to=article-1"><img src="https://raw.githubusercontent.com/SMKH-PRO/SMKH-PRO/cards/article-1.svg" alt="My newest article" width="49%"></a>
+  <a href="https://kashanhaider.com/go/?to=article-2"><img src="https://raw.githubusercontent.com/SMKH-PRO/SMKH-PRO/cards/article-2.svg" alt="My second newest article" width="49%"></a>
+</p>
+<p align="center">
+  <a href="https://kashanhaider.com/go/?to=article-3"><img src="https://raw.githubusercontent.com/SMKH-PRO/SMKH-PRO/cards/article-3.svg" alt="My third newest article" width="49%"></a>
+  <a href="https://kashanhaider.com/go/?to=article-4"><img src="https://raw.githubusercontent.com/SMKH-PRO/SMKH-PRO/cards/article-4.svg" alt="My fourth newest article" width="49%"></a>
+</p>
 
 <p align="center"><a href="https://kashanhaider.com/writing/"><b>Every article →</b></a></p>
 
