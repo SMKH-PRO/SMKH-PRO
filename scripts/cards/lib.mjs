@@ -30,7 +30,7 @@ export function wrap(text, max, lines) {
 
 /** A remote image as a small JPEG data URI (cover-cropped), so the card needs no other request. */
 export async function thumb(url, w, h) {
-  const res = await fetch(url, { headers: { 'user-agent': 'Mozilla/5.0 (profile cards)' } });
+  const res = await fetch(url, { headers: { 'user-agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36' } });
   if (!res.ok) throw new Error(`thumb ${res.status} ${url}`);
   const buf = Buffer.from(await res.arrayBuffer());
   const jpg = await sharp(buf).resize(w * 2, h * 2, { fit: 'cover', position: 'attention' }).jpeg({ quality: 70 }).toBuffer();
