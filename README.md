@@ -17,29 +17,25 @@ I'm an AI engineer with 8+ years of shipping. Most of my code today is written b
 
 ## What I engineer
 
-<table>
-  <tr>
-    <td width="50%"><a href="https://kashanhaider.com/ai-agent-development/"><img src="assets/engineer-agents.svg" alt="AI agents and harnesses" width="100%"></a></td>
-    <td width="50%"><a href="https://kashanhaider.com/claude-code-consultant/"><img src="assets/engineer-claude-code.svg" alt="Claude Code automation" width="100%"></a></td>
-  </tr>
-  <tr>
-    <td width="50%"><a href="https://kashanhaider.com/llm-integration/"><img src="assets/engineer-mcp.svg" alt="MCP servers and LLM features" width="100%"></a></td>
-    <td width="50%"><a href="https://kashanhaider.com/react-native-ai-apps/"><img src="assets/engineer-apps.svg" alt="Mobile and web products" width="100%"></a></td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://kashanhaider.com/ai-agent-development/"><img src="assets/engineer-agents.svg" alt="AI agents and harnesses" width="49%"></a>
+  <a href="https://kashanhaider.com/claude-code-consultant/"><img src="assets/engineer-claude-code.svg" alt="Claude Code automation" width="49%"></a>
+</p>
+<p align="center">
+  <a href="https://kashanhaider.com/llm-integration/"><img src="assets/engineer-mcp.svg" alt="MCP servers and LLM features" width="49%"></a>
+  <a href="https://kashanhaider.com/react-native-ai-apps/"><img src="assets/engineer-apps.svg" alt="Mobile and web products" width="49%"></a>
+</p>
 
 ## Things I built
 
-<table>
-  <tr>
-    <td width="50%"><a href="https://kashanhaider.com/work/agent-rewake/"><img src="assets/built-rewake.svg" alt="Agent Rewake" width="100%"></a></td>
-    <td width="50%"><a href="https://kashanhaider.com/work/qorvex/"><img src="assets/built-qorvex.svg" alt="Qorvex, an AI-controlled router" width="100%"></a></td>
-  </tr>
-  <tr>
-    <td width="50%"><a href="https://kashanhaider.com/work/solar-smart-home/"><img src="assets/built-solar.svg" alt="A solar home that predicts the night" width="100%"></a></td>
-    <td width="50%"><a href="https://kashanhaider.com/work/autonomous-ai-team/"><img src="assets/built-team.svg" alt="My autonomous AI engineering team" width="100%"></a></td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://kashanhaider.com/work/agent-rewake/"><img src="assets/built-rewake.svg" alt="Agent Rewake" width="49%"></a>
+  <a href="https://kashanhaider.com/work/qorvex/"><img src="assets/built-qorvex.svg" alt="Qorvex, an AI-controlled router" width="49%"></a>
+</p>
+<p align="center">
+  <a href="https://kashanhaider.com/work/solar-smart-home/"><img src="assets/built-solar.svg" alt="A solar home that predicts the night" width="49%"></a>
+  <a href="https://kashanhaider.com/work/autonomous-ai-team/"><img src="assets/built-team.svg" alt="My autonomous AI engineering team" width="49%"></a>
+</p>
 
 ## Tools I reach for
 
@@ -50,12 +46,7 @@ I'm an AI engineer with 8+ years of shipping. Most of my code today is written b
 ## Lately
 
 <p align="center">
-  <img alt="GitHub stats" height="170" src="https://github-readme-stats.vercel.app/api?username=SMKH-PRO&show_icons=true&hide_border=true&count_private=true&bg_color=0d1d28&title_color=ffb547&text_color=c3d2dc&icon_color=5be3a6&ring_color=ffb547&rank_icon=github">
-  <img alt="Contribution streak" height="170" src="https://streak-stats.demolab.com/?user=SMKH-PRO&hide_border=true&background=0d1d28&ring=ffb547&fire=ffb547&currStreakNum=eaf2f7&sideNums=eaf2f7&currStreakLabel=ffb547&sideLabels=93a8b7&dates=93a8b7&stroke=1f3444">
-</p>
-
-<p align="center">
-  <img alt="Where my last 7 days went" src="images/stat.svg">
+  <img alt="Contribution streak" width="560" src="https://streak-stats.demolab.com/?user=SMKH-PRO&hide_border=true&background=0d1d28&ring=ffb547&fire=ffb547&currStreakNum=eaf2f7&sideNums=eaf2f7&currStreakLabel=ffb547&sideLabels=93a8b7&dates=93a8b7&stroke=1f3444">
 </p>
 
 <picture>
