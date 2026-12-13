@@ -46,7 +46,7 @@ I'm an AI engineer with 8+ years of shipping. Most of my code today is written b
 ## Lately
 
 <p align="center">
-  <img alt="Contribution streak" width="560" src="https://streak-stats.demolab.com/?user=SMKH-PRO&hide_border=true&background=0d1d28&ring=ffb547&fire=ffb547&currStreakNum=eaf2f7&sideNums=eaf2f7&currStreakLabel=ffb547&sideLabels=93a8b7&dates=93a8b7&stroke=1f3444">
+  <img alt="Contribution streak" width="560" src="https://streak-stats.demolab.com/?user=SMKH-PRO&disable_animations=true&hide_border=true&background=0d1d28&ring=ffb547&fire=ffb547&currStreakNum=eaf2f7&sideNums=eaf2f7&currStreakLabel=ffb547&sideLabels=93a8b7&dates=93a8b7&stroke=1f3444">
 </p>
 
 <picture>
