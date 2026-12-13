@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-label="Kashan Haider, Senior AI Engineer: I build AI agents and the harnesses that make them reliable">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#08131b"/>
+      <stop offset="1" stop-color="#0f2433"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.18" cy="0.3" r="0.6">
+      <stop offset="0" stop-color="#ffb547" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#ffb547" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#bedcf0" stroke-opacity="0.06"/>
+    </pattern>
+    <linearGradient id="name" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#eaf2f7"/>
+      <stop offset="1" stop-color="#ffd27a"/>
+    </linearGradient>
+    <style>
+      .t { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 15px; }
+      .s { font-family: -apple-system, 'Segoe UI', Inter, Helvetica, Arial, sans-serif; }
+      .line { opacity: 0; animation: show 9s infinite; }
+      .l1 { animation-delay: 0.3s } .l2 { animation-delay: 1.2s } .l3 { animation-delay: 2.1s }
+      .l4 { animation-delay: 3.0s } .l5 { animation-delay: 3.9s } .l6 { animation-delay: 4.8s }
+      @keyframes show { 0% { opacity: 0; transform: translateY(4px) } 4%, 88% { opacity: 1; transform: none } 96%, 100% { opacity: 0 } }
+      .pulse { animation: pulse 1.8s ease-in-out infinite; transform-origin: center; transform-box: fill-box; }
+      @keyframes pulse { 0%, 100% { opacity: 1 } 50% { opacity: 0.35 } }
+      .caret { animation: blink 1s steps(1) infinite; }
+      @keyframes blink { 50% { opacity: 0 } }
+      @media (prefers-reduced-motion: reduce) { .line { animation: none; opacity: 1 } .pulse, .caret { animation: none } }
+    </style>
+  </defs>
+  <rect width="1200" height="380" rx="24" fill="url(#bg)"/>
+  <rect width="1200" height="380" rx="24" fill="url(#grid)"/>
+  <rect width="1200" height="380" rx="24" fill="url(#glow)"/>
+
+  <g class="s">
+    <circle class="pulse" cx="68" cy="84" r="6" fill="#5be3a6"/>
+    <text x="84" y="89" fill="#5be3a6" font-size="15" font-weight="600" letter-spacing="1.5">BUILDING WITH MY AI AGENTS</text>
+    <text x="60" y="160" fill="url(#name)" font-size="64" font-weight="800" letter-spacing="-1.5">Kashan Haider</text>
+    <text x="62" y="204" fill="#ffb547" font-size="24" font-weight="700">Senior AI Engineer</text>
+    <text x="62" y="248" fill="#c3d2dc" font-size="19">I build AI agents, and the harnesses</text>
+    <text x="62" y="276" fill="#c3d2dc" font-size="19">that make them reliable enough to ship.</text>
+    <text x="62" y="326" fill="#93a8b7" font-size="15">kashanhaider.com</text>
+  </g>
+
+  <g transform="translate(640 56)">
+    <rect width="500" height="268" rx="14" fill="#0b1a24" stroke="#bedcf0" stroke-opacity="0.16"/>
+    <circle cx="22" cy="22" r="5.5" fill="#ff6b6b"/><circle cx="40" cy="22" r="5.5" fill="#ffb547"/><circle cx="58" cy="22" r="5.5" fill="#5be3a6"/>
+    <text x="250" y="27" text-anchor="middle" class="t" font-size="13" fill="#6d8597">agent-run.log</text>
+    <line x1="0" y1="42" x2="500" y2="42" stroke="#bedcf0" stroke-opacity="0.1"/>
+    <g class="t">
+      <text class="line l1" x="22" y="74"><tspan fill="#3bccff">plan</tspan><tspan x="104" fill="#eaf2f7">split the task into 4 steps</tspan></text>
+      <text class="line l2" x="22" y="106"><tspan fill="#3bccff">code</tspan><tspan x="104" fill="#eaf2f7">agents write it in parallel</tspan></text>
+      <text class="line l3" x="22" y="138"><tspan fill="#3bccff">review</tspan><tspan x="104" fill="#eaf2f7">independent reviewer checks</tspan></text>
+      <text class="line l4" x="22" y="170"><tspan fill="#5be3a6">✓</tspan><tspan x="104" fill="#eaf2f7">tests, types, a11y: all green</tspan></text>
+      <text class="line l5" x="22" y="202"><tspan fill="#5be3a6">✓</tspan><tspan x="104" fill="#eaf2f7">merged and deployed</tspan></text>
+      <text class="line l6" x="22" y="234"><tspan fill="#ffb547">❯</tspan><tspan x="40" fill="#93a8b7">next task</tspan><tspan class="caret" fill="#ffb547"> ▍</tspan></text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="188" viewBox="0 0 580 188" role="img" aria-label="My autonomous AI engineering team: Planner, developer, QA, security and release agents that ship real pull requests.">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1d28"/><stop offset="1" stop-color="#102331"/></linearGradient>
+    <radialGradient id="h" cx="0.12" cy="0.2" r="0.7"><stop offset="0" stop-color="#c9a8ff" stop-opacity="0.16"/><stop offset="1" stop-color="#c9a8ff" stop-opacity="0"/></radialGradient>
+    <style>.f { font-family: -apple-system, 'Segoe UI', Inter, Helvetica, Arial, sans-serif; } .ic { animation: float 4s ease-in-out infinite; } @keyframes float { 50% { transform: translate(52px, 60px) scale(1.06); } } @media (prefers-reduced-motion: reduce) { .ic { animation: none; } }</style>
+  </defs>
+  <rect x="1" y="1" width="578" height="186" rx="18" fill="url(#g)" stroke="#bedcf0" stroke-opacity="0.14"/>
+  <rect x="1" y="1" width="578" height="186" rx="18" fill="url(#h)"/>
+  <rect x="1" y="30" width="4" height="56" rx="2" fill="#c9a8ff"/>
+  <circle cx="52" cy="60" r="30" fill="#c9a8ff" fill-opacity="0.1"/>
+  <g class="ic" transform="translate(52 60)"><circle cx="-9" cy="-6" r="7" fill="none" stroke="#c9a8ff" stroke-width="2.5"/><circle cx="10" cy="-6" r="7" fill="none" stroke="#c9a8ff" stroke-width="2.5"/><path d="M-22 18C-20 6 2 6 3 18M-3 18C-2 6 20 6 22 18" fill="none" stroke="#c9a8ff" stroke-width="2.5" stroke-linecap="round"/></g>
+  <text class="f" x="100" y="68" fill="#eaf2f7" font-size="22" font-weight="750">My autonomous AI engineering team</text>
+  <text class="f" x="32" y="128" fill="#c3d2dc" font-size="16">Planner, developer, QA, security and release</text>
+  <text class="f" x="32" y="152" fill="#c3d2dc" font-size="16">agents that ship real pull requests.</text>
+  <text class="f" x="540" y="68" fill="#c9a8ff" font-size="22" font-weight="700" text-anchor="end">→</text>
+</svg>
