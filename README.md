@@ -89,7 +89,7 @@ Claude Code agents I built, on one shared routine. 17,700+ commits in 2026. [How
 <p align="center"><a href="https://kashanhaider.com/writing/"><b>Every article →</b></a></p>
 
 <p align="center">
-  <a href="https://kashanhaider.com/about/"><img alt="My GitHub contributions, private company work included: last year, all time, streaks and the last 52 weeks" src="https://raw.githubusercontent.com/SMKH-PRO/SMKH-PRO/cards/stats.svg" width="100%"></a>
+  <a href="https://kashanhaider.com/about/"><img alt="My GitHub contributions: last year, all time, streaks and the last 52 weeks" src="https://raw.githubusercontent.com/SMKH-PRO/SMKH-PRO/cards/stats.svg" width="100%"></a>
 </p>
 
 <picture>

@@ -4,7 +4,7 @@ name: Live cards
 # `cards` branch, so the default branch never gets a daily commit (fake contribution-graph activity).
 on:
   schedule:
-    - cron: '30 4 * * *'
+    - cron: '15 */6 * * *'
   workflow_dispatch:
   push:
     branches: [master]

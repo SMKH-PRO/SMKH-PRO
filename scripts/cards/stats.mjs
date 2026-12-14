@@ -57,7 +57,7 @@ export function renderStats(s, updated) {
     [`${s.longest} days`, 'longest streak', C.blue],
     [`${s.current} days`, 'current streak', C.amber],
   ];
-  let body = `<text class="f" x="40" y="52" font-size="13" font-weight="700" letter-spacing="2" fill="${C.amber}">ON GITHUB · PRIVATE COMPANY WORK INCLUDED</text>`;
+  let body = `<text class="f" x="40" y="52" font-size="13" font-weight="700" letter-spacing="2" fill="${C.amber}">ON GITHUB</text>`;
   tiles.forEach(([v, l, c], i) => {
     const x = 40 + i * 270;
     body += `<text class="f" x="${x}" y="104" font-size="40" font-weight="800" fill="${C.text}">${esc(v)}</text>`;
@@ -72,7 +72,7 @@ export function renderStats(s, updated) {
   body += `<text class="f" x="1120" y="52" text-anchor="end" font-size="12" fill="${C.muted}">last 52 weeks · updated ${esc(updated)}</text>`;
   return frame({
     w, h, accent: C.amber,
-    label: `On GitHub: ${fmt(s.lastYear)} contributions in the last year, ${fmt(s.total)} since ${FIRST_YEAR}, longest streak ${s.longest} days, current streak ${s.current} days. Private company work included.`,
+    label: `On GitHub: ${fmt(s.lastYear)} contributions in the last year, ${fmt(s.total)} since ${FIRST_YEAR}, longest streak ${s.longest} days, current streak ${s.current} days.`,
     style: `.b { transform-box: fill-box; transform-origin: bottom; animation: grow .8s ease-out both; } @keyframes grow { from { transform: scaleY(0); } }`,
     body,
   });
